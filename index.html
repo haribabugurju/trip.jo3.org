@@ -448,7 +448,49 @@ footer strong {
     object-fit: contain;
     margin: 15px auto;
 }
+/* GOVERNMENT REGISTRATION CERTIFICATES */
 
+.registration-gallery {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.registration-gallery h3 {
+    color: #641b2e;
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.registration-images {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.registration-images img {
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fff;
+    padding: 5px;
+}
+
+.registration-images p {
+    text-align: center;
+    color: #641b2e;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+@media(max-width: 600px) {
+    .registration-images img {
+        height: 130px;
+    }
+}
 </style>
 </head>
 
@@ -908,6 +950,32 @@ Tirupati Research &amp; Innovation Publications · Academic and Research Support
                 height:auto;
                 object-fit:contain;
                 border-radius:10px;">
+</div>
+      <!-- GOVERNMENT REGISTRATION CERTIFICATES -->
+
+<div class="registration-gallery">
+
+    <h3>Government Registrations</h3>
+
+    <div class="registration-images">
+
+        <div>
+            <a href="udyam-registration.jpg" target="_blank">
+                <img src="udyam-registration.jpg"
+                     alt="MSME Udyam Registration Certificate">
+            </a>
+            <p>MSME Udyam Registration</p>
+        </div>
+
+        <div>
+            <a href="ap-shop-establishment.jpg" target="_blank">
+                <img src="ap-shop-establishment.jpg"
+                     alt="AP Government Registration">
+            </a>
+            <p>AP Shop & Establishment</p>
+        </div>
+
+    </div>
 </div>
     </aside>
 
