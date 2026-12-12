@@ -491,6 +491,39 @@ footer strong {
         height: 130px;
     }
 }
+
+/* TRIP SCROLLING ANNOUNCEMENT */
+.announcement-bar {
+    width: 100%;
+    overflow: hidden;
+    background: #641b2e;
+    padding: 12px 0;
+    border-top: 2px solid #d6b438;
+    border-bottom: 2px solid #d6b438;
+    white-space: nowrap;
+}
+
+.announcement-content {
+    display: inline-flex;
+    gap: 60px;
+    animation: tripScroll 30s linear infinite;
+}
+
+.announcement-content span {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+@keyframes tripScroll {
+    from { transform: translateX(100vw); }
+    to { transform: translateX(-100%); }
+}
+
+.announcement-bar:hover .announcement-content {
+    animation-play-state: paused;
+}
+
 </style>
 </head>
 
@@ -526,6 +559,18 @@ Tirupati Research &amp; Innovation Publications · Academic and Research Support
   <a href="#contact">Contact</a>
 </div>
 </nav>
+
+<!-- TRIP SCROLLING ANNOUNCEMENT -->
+<div class="announcement-bar">
+  <div class="announcement-content">
+    <span>📢 APPSC Group-II Study Materials Available</span>
+    <span>📚 Banking, SSC & RRB Coaching Materials Available</span>
+    <span>🎓 Journal Publication Services Available</span>
+    <span>📜 Patent and Design Registration Support</span>
+    <span>📖 Book Chapter and E-Book Publication</span>
+    <span>📞 Contact: 7382250701</span>
+  </div>
+</div>
 
 <main>
 
